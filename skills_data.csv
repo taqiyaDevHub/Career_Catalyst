@@ -1,0 +1,120 @@
+career,skill,required_level,weight,resource
+AI Engineer,Python,5,0.9,https://www.learnpython.org/
+AI Engineer,Machine Learning,5,1,https://www.coursera.org/learn/machine-learning
+AI Engineer,Statistics,4,0.8,https://www.khanacademy.org/math/statistics-probability
+AI Engineer,Deep Learning,4,0.9,https://www.deeplearning.ai/
+AI Engineer,Data Handling,4,0.7,https://pandas.pydata.org/docs/
+,,,,
+Data Analyst,Excel,5,0.9,https://www.excel-easy.com/
+Data Analyst,SQL,5,1,https://www.w3schools.com/sql/
+Data Analyst,Python,4,0.8,https://www.learnpython.org/
+Data Analyst,Data Visualization,4,0.9,https://www.tableau.com/learn
+Data Analyst,Statistics,4,0.8,https://www.khanacademy.org/math/statistics-probability
+,,,,
+Web Developer,HTML,5,0.9,https://www.w3schools.com/html/
+Web Developer,CSS,5,0.9,https://www.w3schools.com/css/
+Web Developer,JavaScript,5,1,https://javascript.info/
+Web Developer,React,4,0.8,https://react.dev/learn
+Web Developer,Git,4,0.7,https://git-scm.com/docs
+,,,,
+Mobile App Developer,Java/Kotlin,5,1,https://developer.android.com/courses
+Mobile App Developer,Flutter,4,0.9,https://docs.flutter.dev/
+Mobile App Developer,UI Design,4,0.8,https://www.figma.com/resources/learn-design/
+Mobile App Developer,APIs,4,0.8,https://rapidapi.com/learn
+Mobile App Developer,Debugging,4,0.7,https://developer.android.com/studio/debug
+,,,,
+Cybersecurity Analyst,Networking,5,1,https://www.cisco.com/c/en/us/training-events/training-certifications.html
+Cybersecurity Analyst,Ethical Hacking,5,1,https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/
+Cybersecurity Analyst,Linux,4,0.9,https://linuxjourney.com/
+Cybersecurity Analyst,Cryptography,4,0.8,https://www.coursera.org/learn/crypto
+Cybersecurity Analyst,Risk Assessment,4,0.7,https://www.isaca.org/resources
+,,,,
+Cloud Engineer,AWS,5,1,https://aws.amazon.com/training/
+Cloud Engineer,Networking,5,0.9,https://www.cisco.com/
+Cloud Engineer,Docker,4,0.9,https://docs.docker.com/get-started/
+Cloud Engineer,Kubernetes,4,0.9,https://kubernetes.io/docs/home/
+Cloud Engineer,Linux,4,0.8,https://linuxjourney.com/
+,,,,
+UI/UX Designer,Wireframing,5,0.9,https://www.figma.com/
+UI/UX Designer,User Research,5,1,https://www.interaction-design.org/
+UI/UX Designer,Prototyping,4,0.9,https://www.adobe.com/products/xd.html
+UI/UX Designer,Design Principles,4,0.8,https://www.coursera.org/learn/ui-ux-design
+UI/UX Designer,Usability Testing,4,0.8,https://www.nngroup.com/
+,,,,
+Software Engineer,Data Structures,5,1,https://www.geeksforgeeks.org/data-structures/
+Software Engineer,Algorithms,5,1,https://www.coursera.org/specializations/algorithms
+Software Engineer,OOP,5,0.9,https://www.w3schools.com/python/python_classes.asp
+Software Engineer,System Design,4,0.9,https://github.com/donnemartin/system-design-primer
+Software Engineer,Git,4,0.8,https://git-scm.com/docs
+,,,,
+DevOps Engineer,CI/CD,5,1,https://www.jenkins.io/doc/
+DevOps Engineer,Docker,5,0.9,https://docs.docker.com/
+DevOps Engineer,Kubernetes,4,0.9,https://kubernetes.io/docs/
+DevOps Engineer,Cloud Platforms,5,1,https://aws.amazon.com/
+DevOps Engineer,Scripting,4,0.8,https://www.learnshell.org/
+,,,,
+Game Developer,C++,5,1,https://www.learncpp.com/
+Game Developer,Unity,5,0.9,https://learn.unity.com/
+Game Developer,Game Physics,4,0.8,https://www.khanacademy.org/science/physics
+Game Developer,3D Modeling,4,0.7,https://www.blender.org/support/tutorials/
+Game Developer,Problem Solving,5,0.9,https://www.hackerrank.com/
+,,,,
+Data Scientist,Python,5,1,https://www.learnpython.org/
+Data Scientist,Machine Learning,5,1,https://www.coursera.org/learn/machine-learning
+Data Scientist,Statistics,5,1,https://www.khanacademy.org/math/statistics-probability
+Data Scientist,Data Visualization,4,0.9,https://www.tableau.com/learn
+Data Scientist,SQL,4,0.8,https://www.w3schools.com/sql/
+,,,,
+AI Researcher,Mathematics,5,1,https://www.khanacademy.org/math
+AI Researcher,Deep Learning,5,1,https://www.deeplearning.ai/
+AI Researcher,Research Skills,5,0.9,https://www.coursera.org/learn/research-methods
+AI Researcher,Python,4,0.8,https://www.learnpython.org/
+AI Researcher,Paper Writing,4,0.8,https://www.overleaf.com/learn
+,,,,
+Backend Developer,Python/Java,5,1,https://www.w3schools.com/
+Backend Developer,Databases,5,1,https://www.w3schools.com/sql/
+Backend Developer,APIs,5,0.9,https://rapidapi.com/learn
+Backend Developer,System Design,4,0.9,https://github.com/donnemartin/system-design-primer
+Backend Developer,Authentication,4,0.8,https://auth0.com/learn
+,,,,
+Frontend Developer,HTML,5,0.9,https://www.w3schools.com/html/
+Frontend Developer,CSS,5,0.9,https://www.w3schools.com/css/
+Frontend Developer,JavaScript,5,1,https://javascript.info/
+Frontend Developer,React,5,1,https://react.dev/learn
+Frontend Developer,UI Design,4,0.8,https://www.figma.com/resources/learn-design/
+,,,,
+Database Administrator,SQL,5,1,https://www.w3schools.com/sql/
+Database Administrator,Database Design,5,0.9,https://www.geeksforgeeks.org/dbms/
+Database Administrator,Performance Tuning,4,0.9,https://www.oracle.com/database/
+Database Administrator,Backup & Recovery,4,0.8,https://www.ibm.com/docs
+Database Administrator,Security,4,0.8,https://www.coursera.org/learn/cyber-security
+,,,,
+Network Engineer,Networking,5,1,https://www.cisco.com/
+Network Engineer,TCP/IP,5,0.9,https://www.geeksforgeeks.org/computer-network-tutorials/
+Network Engineer,Routing & Switching,5,0.9,https://www.cisco.com/
+Network Engineer,Network Security,4,0.8,https://www.coursera.org/learn/network-security
+Network Engineer,Troubleshooting,4,0.8,https://www.netacad.com/
+,,,,
+QA Engineer,Testing Fundamentals,5,1,https://www.guru99.com/software-testing.html
+QA Engineer,Automation Testing,5,1,https://www.selenium.dev/documentation/
+QA Engineer,Selenium,4,0.9,https://www.selenium.dev/
+QA Engineer,Bug Tracking,4,0.8,https://www.atlassian.com/software/jira
+QA Engineer,Test Cases,4,0.8,https://www.guru99.com/test-case.html
+,,,,
+Product Manager,Product Strategy,5,1,https://www.productschool.com/
+Product Manager,Communication,5,0.9,https://www.coursera.org/learn/communication-skills
+Product Manager,Market Research,4,0.9,https://www.coursera.org/learn/market-research
+Product Manager,Roadmapping,4,0.8,https://www.atlassian.com/agile/product-management
+Product Manager,Leadership,4,0.8,https://www.coursera.org/learn/leadership
+,,,,
+Digital Marketer,SEO,5,1,https://moz.com/learn/seo
+Digital Marketer,Social Media Marketing,5,0.9,https://www.hootsuite.com/resources
+Digital Marketer,Content Marketing,4,0.9,https://contentmarketinginstitute.com/
+Digital Marketer,Google Ads,4,0.8,https://skillshop.withgoogle.com/
+Digital Marketer,Analytics,4,0.8,https://analytics.google.com/
+,,,,
+Business Analyst,Data Analysis,5,1,https://www.coursera.org/learn/data-analysis
+Business Analyst,Excel,5,0.9,https://www.excel-easy.com/
+Business Analyst,SQL,4,0.9,https://www.w3schools.com/sql/
+Business Analyst,Requirement Gathering,5,0.9,https://www.iiba.org/
+Business Analyst,Communication,4,0.8,https://www.coursera.org/learn/communication-skills
